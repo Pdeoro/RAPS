@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Autoevaluación - RAPS</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2 class="logo">RAPS</h2>
+    <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="tests.html">Autoevaluación</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Autoevaluación Emocional</h1>
+    <p>Responde estas preguntas para conocer tu nivel de estrés.</p>
+</section>
+
+<section class="card" style="margin: auto; max-width:600px;">
+
+    <form id="testForm">
+
+        <p>1. ¿Te sientes abrumado frecuentemente?</p>
+        <select name="q1">
+            <option value="0">Nunca</option>
+            <option value="1">A veces</option>
+            <option value="2">Frecuentemente</option>
+        </select>
+
+        <p>2. ¿Tienes dificultad para relajarte?</p>
+        <select name="q2">
+            <option value="0">Nunca</option>
+            <option value="1">A veces</option>
+            <option value="2">Frecuentemente</option>
+        </select>
+
+        <p>3. ¿Te cuesta socializar en nuevos entornos?</p>
+        <select name="q3">
+            <option value="0">Nunca</option>
+            <option value="1">A veces</option>
+            <option value="2">Frecuentemente</option>
+        </select>
+
+        <p>4. ¿Te sientes solo/a a menudo?</p>
+        <select name="q3">
+            <option value="0">Nunca</option>
+            <option value="1">A veces</option>
+            <option value="2">Frecuentemente</option>
+        </select>
+
+        <p>5. ¿Te sientes excluido/a?</p>
+        <select name="q3">
+            <option value="0">Nunca</option>
+            <option value="1">A veces</option>
+            <option value="2">Frecuentemente</option>
+        </select>
+
+        <p>6. ¿Sientes que estorbas en las actividades?</p>
+        <select name="q3">
+            <option value="0">Nunca</option>
+            <option value="1">A veces</option>
+            <option value="2">Frecuentemente</option>
+        </select>
+
+        <p>7. ¿Sientes que te juzgan con la mirada?</p>
+        <select name="q3">
+            <option value="0">Nunca</option>
+            <option value="1">A veces</option>
+            <option value="2">Frecuentemente</option>
+        </select>
+
+        <br><br>
+        <button type="button" class="btn-primary" onclick="calcularResultado()">
+            Ver Resultado
+        </button>
+
+    </form>
+
+    <h3 id="resultado" style="margin-top:20px;"></h3>
+
+</section>
+
+<footer>
+    <p>© 2026 RAPS - Proyecto Académico</p>
+</footer>
+
+<script>
+function calcularResultado() {
+    let form = document.getElementById("testForm");
+    let total = 0;
+
+    total += parseInt(form.q1.value);
+    total += parseInt(form.q2.value);
+    total += parseInt(form.q3.value);
+
+    let resultado = document.getElementById("resultado");
+
+    if (total <= 2) {
+        resultado.innerHTML = "Nivel bajo de estrés 😊";
+    } else if (total <= 4) {
+        resultado.innerHTML = "Nivel moderado de estrés ⚠️";
+    } else {
+        resultado.innerHTML = "Nivel alto de estrés 🔴 Se recomienda buscar apoyo profesional.";
+    }
+}
+</script>
+
+</body>
+</html>

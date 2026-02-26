@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - RAPS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="login-card">
+        <h2>Iniciar Sesión</h2>
+
+        <form>
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type id="username" placeholder="Usuario" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="email" id="email" placeholder="Correo electrónico" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Contraseña" required>
+            </div>
+             <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="ConfirmPassword" placeholder="Repite la contraseña" required>
+
+                
+            </div>
+            <div class="g-recaptcha" data-sitekey="6LeCwnUsAAAAAOj-s1z733bNMizkMEwtYoCuDXg_"></div>
+
+            <button type="button" class="btn-principal" onclick="registerUser()">
+    Registrarse
+</button>
+
+            <p class="extra">
+                ¿Ya tienes una cuenta? <a href="login.html">inicia sesión</a>
+            </p>
+        </form>
+    </div>
+
+</div>
+<script src="js/auth.js"></script>
+</body>
+</html>

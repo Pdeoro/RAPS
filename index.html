@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>RAPS - Red de Apoyo Psicosocial</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2 class="logo">RAPS</h2>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="tests.html">Autoevaluación</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        
+    </ul>
+
+    <button onclick="toggleMode()" class="mode-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Red de Apoyo Psicosocial</h1>
+    <p>Conectando personas, brindando apoyo y promoviendo bienestar emocional.</p>
+    <a href="recursos.html" class="btn-primary">Explorar Recursos</a>
+</section>
+
+<!-- SERVICIOS -->
+<section class="cards">
+
+    <a href="recursos.html" class="card card-link">
+    <i class="fa-solid fa-brain icon"></i>
+    <h3>Psicoeducación</h3>
+    <p>Videos y guías para mejorar habilidades sociales y manejo emocional.</p>
+</a>
+
+    <div class="card">
+        <i class="fa-solid fa-heart icon"></i>
+        <h3>Apoyo Emocional</h3>
+        <p>Información sobre líneas de ayuda y profesionales certificados.</p>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-comments icon"></i>
+        <h3>Interacción</h3>
+        <p>Próximamente: foros y herramientas interactivas.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 RAPS - Proyecto Académico</p>
+</footer>
+
+<script>
+function toggleMode() {
+    document.body.classList.toggle("dark-mode");
+}
+</script>
+
+</body>
+</html>
